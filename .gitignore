@@ -1,0 +1,16 @@
+# Build & release artifacts
+build/
+dist/
+
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Local debug & runtime backups
+*.unreadable-*.json
+.vscode/
+.idea/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
